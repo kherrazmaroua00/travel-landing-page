@@ -1,0 +1,91 @@
+.services {
+  text-align: center;
+  padding: 80px 40px;
+  background: #fff;
+  margin-bottom: 5rem; /* default bottom space */
+  z-index: 1;
+}
+
+.services h2 {
+  font-size: 3rem;
+  color: #0c5a6f;
+  margin-bottom: 4rem;
+}
+
+.services-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  flex: 1 1 200px;
+  max-width: 250px;
+  padding: 30px 20px;
+  border-radius: 12px;
+  background: transparent;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid transparent; /* default state */
+}
+
+.service-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-size: 18px;
+  color: #0c5a6f;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Hover effect */
+.service-card:hover {
+  background: #f9f9f9;
+  border: 1px solid #dbe4eb;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-6px);
+}
+
+/* Phones */
+@media screen and (max-width: 768px) {
+  .service-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+    border: 1px solid #dbe4eb8e;
+  }
+  .services {
+    margin-bottom: 8rem;
+  }
+}
+
+/* Tablets */
+@media screen and (max-width: 1024px) {
+  .services {
+    margin-bottom: 10rem;
+  }
+  .service-card {
+    border: 1px solid #dbe4eb8e;
+  }
+}
+
+/* Large screens */
+@media screen and (min-width: 1025px) {
+  .services {
+    margin-bottom: 12rem;
+  }
+  .service-card {
+    border: 1px solid #dbe4eb8e;
+  }
+}

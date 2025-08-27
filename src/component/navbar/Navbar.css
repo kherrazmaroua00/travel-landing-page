@@ -1,0 +1,86 @@
+/* Reset */
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3%;
+  z-index: 10;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo img {
+  height: 10vh;
+}
+
+/* Links */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.menu .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  justify-content: space-evenly;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.5rem;
+  display: inline-block; /* ✅ باش يقدر يتغير بالحجم */
+  transition: all 0.5s ease;
+}
+.navbar button:hover {
+  background-color: #0942503b;
+}
+.nav-links li a:hover {
+  text-decoration: underline;
+  transform: scale(1.2);
+}
+/* ========== RESPONSIVE ========== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .nav-links {
+    gap: 0.5rem;
+  }
+  .auth {
+    gap: 0.5rem;
+  }
+  .logo img {
+    height: 8vh;
+  }
+}
+/* Phones */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem;
+  }
+  .menu {
+    display: none;
+  }
+}
+@media (max-width: 1024px) {
+  .menu {
+    display: none;
+  }
+  .nav-links a {
+    font-size: 1rem;
+  }
+}
+@media screen and (min-width: 1025px) {
+  .nav-links a {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,20 @@
+:root {
+  margin: 0%;
+  font-family: "Playfair Display", serif;
+  padding: 0;
+}
+.button {
+  background: linear-gradient(135deg, #5e9fb1, #094250);
+  padding: 10px 18px;
+  border-radius: 30px;
+  color: white;
+  border: 1px solid #c6dae0;
+
+  text-decoration: none;
+  box-shadow: 10px 16px 19px rgba(0, 0, 0, 0.4);
+  transition: background 0.3s ease;
+}
+.button:hover {
+  background: #0a4857;
+  border: 2px solid #b6c2c5;
+}

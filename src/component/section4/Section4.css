@@ -1,0 +1,37 @@
+.section4 {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 100px;
+  justify-content: center;
+}
+.section4 h1 {
+  color: #0c5a6f;
+  text-align: center;
+  margin: 2rem;
+  font-size: 2.5rem;
+}
+.section4 input {
+  background-color: #0c596f35;
+
+  width: 40%;
+  padding: 1rem;
+  margin: 0.5rem;
+  border-radius: 20px;
+  border: 1px solid #0c596f77;
+}
+.section4 button {
+  padding: 1rem 1.5rem;
+  margin: 1rem;
+}
+@media screen and (max-width: 768px) {
+  .section4 input {
+    width: 80%;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .section4 input {
+    width: 60%;
+  }
+}
